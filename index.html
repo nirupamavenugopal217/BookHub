@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BookNest | Online Book Store</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<header>
+    <div class="logo">📚 BookNest</div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search books...">
+        <button>🔍</button>
+    </div>
+
+    <div class="cart-icon">
+        🛒 <span class="cart-count">2</span>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Categories</a>
+        <a href="#">Best Sellers</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Discover Your Next Favorite Book</h1>
+    <p>Thousands of books. One cozy place.</p>
+    <button>Explore Now</button>
+</section>
+
+<section class="books">
+    <h2>Featured Books</h2>
+
+    <div class="book-list">
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10523361-L.jpg">
+            <h3>The Silent Mind</h3>
+            <p>₹399</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/10958391-L.jpg">
+            <h3>Learn Python</h3>
+            <p>₹499</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+
+        <div class="book-card">
+            <img src="https://covers.openlibrary.org/b/id/8231996-L.jpg">
+            <h3>Atomic Habits</h3>
+            <p>₹299</p>
+            <button class="add-cart">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<section class="cart">
+    <h2>Your Cart</h2>
+
+    <div class="cart-item">
+        <span>The Silent Mind</span>
+        <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+        </div>
+        <span>₹399</span>
+    </div>
+
+    <div class="cart-item">
+        <span>Learn Python</span>
+        <div class="quantity">
+            <button>-</button>
+            <span>1</span>
+            <button>+</button>
+        </div>
+        <span>₹499</span>
+    </div>
+
+    <div class="cart-total">
+        <strong>Total:</strong>
+        <strong>₹898</strong>
+    </div>
+
+    <a href="payment.html">
+        <button class="checkout">Proceed to Checkout</button>
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 BookNest | Designed by Riya</p>
+</footer>
+
+</body>
+</html>
